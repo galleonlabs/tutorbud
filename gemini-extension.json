@@ -1,7 +1,7 @@
 {
   "name": "tutorbud",
-  "version": "1.0.0",
-  "description": "Your private tutoring diary in Claude, ChatGPT or Codex: plan the week, get ready for a lesson, write up how it went and see who still owes you. For UK tutors with a free TutorBud page.",
+  "version": "1.0.1",
+  "description": "Your tutoring diary, in the assistant you already use: plan the week, get ready for a lesson, write up how it went and see who still owes you. For UK private tutors with a free TutorBud page.",
   "mcpServers": {
     "tutorbud": {
       "httpUrl": "https://tutorbud.co.uk/mcp"
