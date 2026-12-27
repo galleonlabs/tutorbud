@@ -1,0 +1,17 @@
+{
+  "name": "tutorbud",
+  "owner": {
+    "name": "Galleon Labs",
+    "url": "https://galleonlabs.io"
+  },
+  "metadata": {
+    "description": "TutorBud, the diary for UK private tutors"
+  },
+  "plugins": [
+    {
+      "name": "tutorbud",
+      "source": "./",
+      "description": "Your private tutoring diary in Claude, ChatGPT or Codex: plan the week, get ready for a lesson, write up how it went and see who still owes you. For UK tutors with a free TutorBud page."
+    }
+  ]
+}

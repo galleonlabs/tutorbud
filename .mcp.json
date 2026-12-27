@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tutorbud": {
+      "type": "http",
+      "url": "https://tutorbud.co.uk/mcp"
+    }
+  }
+}

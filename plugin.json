@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tutorbud",
+  "version": "1.0.0",
+  "description": "Your private tutoring diary in Claude, ChatGPT or Codex: plan the week, get ready for a lesson, write up how it went and see who still owes you. For UK tutors with a free TutorBud page.",
+  "author": {
+    "name": "Galleon Labs",
+    "url": "https://galleonlabs.io"
+  },
+  "homepage": "https://tutorbud.co.uk/help/ai-assistants",
+  "repository": "https://github.com/galleonlabs/tutorbud",
+  "license": "MIT",
+  "keywords": [
+    "tutoring",
+    "tutors",
+    "teachers",
+    "education",
+    "diary",
+    "lesson-notes",
+    "homework",
+    "mcp",
+    "agent-skills"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "TutorBud",
+        "shortDescription": "Your tutoring diary",
+        "longDescription": "Your private tutoring diary in Claude, ChatGPT or Codex: plan the week, get ready for a lesson, write up how it went and see who still owes you. For UK tutors with a free TutorBud page. Lesson write-ups wait in TutorBud for you to check, and nothing reaches a family before that.",
+        "developerName": "Galleon Labs",
+        "category": "Education & Research",
+        "websiteURL": "https://tutorbud.co.uk",
+        "privacyPolicyURL": "https://tutorbud.co.uk/privacy",
+        "termsOfServiceURL": "https://tutorbud.co.uk/terms"
+      }
+    }
+  }
+}

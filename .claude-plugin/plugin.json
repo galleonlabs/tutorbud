@@ -1,0 +1,26 @@
+{
+  "name": "tutorbud",
+  "displayName": "TutorBud for UK Tutors",
+  "version": "1.0.0",
+  "description": "Your private tutoring diary in Claude, ChatGPT or Codex: plan the week, get ready for a lesson, write up how it went and see who still owes you. For UK tutors with a free TutorBud page.",
+  "author": {
+    "name": "Galleon Labs",
+    "url": "https://galleonlabs.io"
+  },
+  "homepage": "https://tutorbud.co.uk/help/ai-assistants",
+  "repository": "https://github.com/galleonlabs/tutorbud",
+  "license": "MIT",
+  "keywords": [
+    "tutoring",
+    "tutors",
+    "teachers",
+    "education",
+    "diary",
+    "lesson-notes",
+    "homework",
+    "mcp",
+    "agent-skills"
+  ],
+  "privacyPolicyUrl": "https://tutorbud.co.uk/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}
